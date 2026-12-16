@@ -1,0 +1,2 @@
+c4c7ac68dc9992d9087a37a494cb8cb64a8295a937d8dc09ac26f71cfce73c6e  TurokAI_Switcher_3.4_Preview_Setup_x64.exe
+b7be0bb56f57f61b3f5f3d7426237d8b93606968d76ea30e8df7c0af117cda03  TurokAI_Switcher_3.4_Preview_Windows_x64.zip
